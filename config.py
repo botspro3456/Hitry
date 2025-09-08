@@ -19,13 +19,13 @@ from logging.handlers import RotatingFileHandler
 #--------------------------------------------
 #Bot token @Botfather
 TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
-APP_ID = int(os.environ.get("APP_ID", "23685822")) #Your API ID from my.telegram.org
-API_HASH = os.environ.get("API_HASH", "ff0572e13ff2f63a50f6dc707e0c4c9f") #Your API Hash from my.telegram.org
+APP_ID = int(os.environ.get("APP_ID", "21710853")) #Your API ID from my.telegram.org
+API_HASH = os.environ.get("API_HASH", "73768ac1c767d4987c3c7bd38cfb8903") #Your API Hash from my.telegram.org
 #--------------------------------------------
 
 CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002847069985")) #Your db channel Id
 OWNER = os.environ.get("OWNER", "eren645") # Owner username without @
-OWNER_ID = int(os.environ.get("OWNER_ID", "6725874739")) # Owner id
+OWNER_ID = int(os.environ.get("OWNER_ID", "Uknowme45678")) # Owner id
 #--------------------------------------------
 PORT = os.environ.get("PORT", "8001")
 #--------------------------------------------
